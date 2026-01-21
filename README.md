@@ -41,6 +41,8 @@ With the venv activated:
 python3 01_introduce_openai.py
 python3 02_openai_response.py
 python3 03_openai_websearch.py
+
+# Other files can be executed. Each file contains a different feature supported by OpenAI
 ```
 
 ## Run unit tests
